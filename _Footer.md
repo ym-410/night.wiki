@@ -1,0 +1,1 @@
+Copyright (c) 2026 ym-410
